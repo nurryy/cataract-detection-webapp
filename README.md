@@ -156,7 +156,7 @@ train/results/
 Clone this repository
 
 ```bash
-git clone https://github.com/nurryy/cataract-detection-webapp.git
+git clone https://github.com/nurryy/Cataract-Detection-Webapp.git
 ```
 
 Install dependencies
