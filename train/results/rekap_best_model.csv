@@ -1,0 +1,7 @@
+Model,Rasio,Fold terbaik,Epoch terbaik,Val Accuracy tertinggi
+resnet50v2,8020,4,18,0.996607304
+mobilenetv2,8020,4,20,0.99575913
+resnet50v2,6040,5,17,0.995475113
+mobilenetv2,7030,4,20,0.995155036
+resnet50v2,7030,3,17,0.993217051
+mobilenetv2,6040,5,16,0.99321264

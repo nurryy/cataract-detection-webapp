@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html style="font-size: 16px;" lang="en">
+
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="keywords" content="Cataract Eye, Welcome to CataractEye, Upload Gambar, Hasil Prediksi, Info, Our Team">
+    <meta name="description" content="">
+    <title>Deteksi Katarak Pada Mata</title>
+    <!-- Icon -->
+    <link rel="shortcut icon" href="{{ url_for('static', filename='eye.ico') }}">
+    <link rel="stylesheet"  href={{ url_for('static', filename='/css/nicepage.css') }} media="screen">
+    <link rel="stylesheet" href={{ url_for('static', filename='/css/Home.css') }} media="screen">
+    <script class="u-script" type="text/javascript" src={{ url_for('static', filename='/js/jquery.js') }} defer=""></script>
+    <script class="u-script" type="text/javascript" src={{ url_for('static', filename='/js/nicepage.js') }} defer=""></script>
+    <meta name="generator" content="Nicepage 5.11.2, nicepage.com">
+    <link id="u-theme-google-font" rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i|Open+Sans:300,300i,400,400i,500,500i,600,600i,700,700i,800,800i">
+    <link id="u-page-google-font" rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:200,200i,300,300i,400,400i,600,600i,700,700i,900,900i">
+    <script src={{ url_for('static', filename='/js/jquery_3.6.0.min.js') }} ></script>
+    <script src={{ url_for('static', filename='/js/bootstrap_3.4.1.min.js') }} ></script>
+    <link rel="stylesheet" href={{ url_for('static', filename='/css/bootstrap.min.css') }} type="text/css">
+    <link rel="stylesheet" href={{ url_for('static', filename='/css/client_side.css') }}  type="text/css">
+    <style> 
+      video
+        {
+          display: block; 
+          width: 350px; 
+          height: 240px; 
+        }
+      canvas 
+        { 
+          display: block; 
+          border: 1px solid black;
+          margin-left: 0px;
+          max-width: 350px;
+          height: auto; 
+        } 
+    </style>
+      
+    <meta name="theme-color" content="#478ac9">
+    <meta property="og:title" content="Home">
+    <meta property="og:type" content="website">
+    <meta data-intl-tel-input-cdn-path="intlTelInput/">
+      
+    <script type="application/ld+json">
+      {
+        "@context": "http://schema.org",
+        "@type": "Organization",
+        "name": "",
+        "logo": "/static/images/Cloudy4.png"
+      }
+    </script> 
+  </head>
+    
+  <body id="page" data-home-page="index.html" data-home-page-title="Home" class="u-body u-xl-mode" data-lang="en">
+
+    <!-- Header/Navbar -->
+    <header class="u-clearfix u-gradient u-header u-sticky u-sticky-9ecb u-header" id="sec-0e32" data-animation-name="" data-animation-duration="0" data-animation-delay="0" data-animation-direction="">
+      <div class="u-clearfix u-sheet u-sheet-1">
+        <a href="http://localhost:5000/cataract-eye?file=#carousel_1118" class="u-image u-logo u-image-1" data-image-width="347" data-image-height="94">
+          <img src={{ url_for('static', filename='/images/Cloudy4.png') }} class="u-logo-image u-logo-image-1">
+        </a>
+        <nav class="u-menu u-menu-dropdown u-offcanvas u-menu-1">
+          <div class="menu-collapse" style="font-size: 1rem; letter-spacing: 0px; text-transform: uppercase; font-weight: 500;">
+            <a class="u-button-style u-custom-active-color u-custom-border u-custom-border-color u-custom-hover-color u-custom-left-right-menu-spacing u-custom-padding-bottom u-custom-text-active-color u-custom-text-color u-custom-text-hover-color u-custom-top-bottom-menu-spacing u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base" href="#">
+              <svg class="u-svg-link" viewBox="0 0 24 24">
+                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#menu-hamburger"></use>
+              </svg>
+              <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <defs>
+                  <symbol id="menu-hamburger" viewBox="0 0 16 16" style="width: 16px; height: 16px;">
+                    <rect y="1" width="16" height="2"></rect>
+                    <rect y="7" width="16" height="2"></rect>
+                    <rect y="13" width="16" height="2"></rect>
+                  </symbol>
+                </defs>
+              </svg>
+            </a>
+          </div>
+          <div class="u-custom-menu u-nav-container">
+            <ul class="u-nav u-spacing-2 u-unstyled u-nav-1">
+              <li class="u-nav-item">
+                <a class="u-active-palette-1-base u-border-active-grey-90 u-border-hover-grey-50 u-border-no-left u-border-no-right u-border-no-top u-button-style u-hover-palette-1-light-1 u-nav-link u-text-active-white u-text-grey-90 u-text-hover-white" href="http://localhost:5000/cataract-eye?file=#carousel_60b7" style="padding: 10px 20px;">Deteksi</a>
+              </li>
+              <li class="u-nav-item">
+                <a class="u-active-palette-1-base u-border-active-grey-90 u-border-hover-grey-50 u-border-no-left u-border-no-right u-border-no-top u-button-style u-hover-palette-1-light-1 u-nav-link u-text-active-white u-text-grey-90 u-text-hover-white" href="http://localhost:5000/cataract-eye?file=#carousel_e8f9" style="padding: 10px 20px;">Info</a>
+              </li>
+              <li class="u-nav-item">
+                <a class="u-active-palette-1-base u-border-active-grey-90 u-border-hover-grey-50 u-border-no-left u-border-no-right u-border-no-top u-button-style u-hover-palette-1-light-1 u-nav-link u-text-active-white u-text-grey-90 u-text-hover-white" href="http://localhost:5000/cataract-eye?file=#sec-b939" style="padding: 10px 20px;">Developer</a>
+              </li>
+            </ul>
+          </div>
+          <div class="u-custom-menu u-nav-container-collapse">
+            <div class="u-black u-container-style u-inner-container-layout u-opacity u-opacity-95 u-sidenav">
+              <div class="u-sidenav-overflow">
+                <div class="u-menu-close"></div>
+                  <ul class="u-align-center u-nav u-popupmenu-items u-unstyled u-nav-2">
+                    <li class="u-nav-item">
+                      <a class="u-button-style u-nav-link" href="http://localhost:5000/cataract-eye?file=#carousel_60b7">Aplikasi</a>
+                    </li>
+                    <li class="u-nav-item">
+                      <a class="u-button-style u-nav-link" href="http://localhost:5000/cataract-eye?file=#carousel_e8f9">Info</a>
+                    </li>
+                    <li class="u-nav-item">
+                      <a class="u-button-style u-nav-link" href="http://localhost:5000/cataract-eye?file=#sec-b939">Team</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            <div class="u-black u-menu-overlay u-opacity u-opacity-70"></div>
+          </div>
+        </nav>
+      </div>
+      <style class="u-sticky-style" data-style-id="9ecb">.u-sticky-fixed.u-sticky-9ecb, .u-body.u-sticky-fixed .u-sticky-9ecb 
+        {
+          box-shadow: 5px 5px 20px 0 rgba(0,0,0,0.4) !important
+        }
+      </style>
+    </header>
+
+    <!-- Halaman Awal -->
+    <section class="u-clearfix u-image u-valign-middle u-section-1" id="carousel_1118" data-image-width="1000" data-image-height="1156">
+      <div class="u-clearfix u-expanded-width u-gutter-0 u-layout-wrap u-layout-wrap-1">
+        <div class="u-layout">
+          <div class="u-layout-row">
+            <div class="u-align-left u-container-style u-gradient u-layout-cell u-left-cell u-size-27 u-layout-cell-1">
+              <div class="u-container-layout u-container-layout-1">
+                <h1 class="u-custom-font u-font-source-sans-pro u-text u-text-custom-color-3 u-title u-text-1">Cataract Eye</h1>
+                <p class="u-large-text u-text u-text-variant u-text-2">Deteksi katarak pada mata.</p>
+                <a href="http://localhost:5000/cataract-eye?#carousel_786c" class="u-border-none u-btn u-btn-round u-button-style u-custom-color-3 u-radius-20 u-btn-1">Mulai</a>
+              </div>
+            </div>
+            <div class="u-container-style u-image u-layout-cell u-right-cell u-size-33 u-image-1" data-image-width="1080" data-image-height="1080">
+              <div class="u-container-layout u-container-layout-2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Halaman Welcome -->
+    <section class="u-clearfix u-grey-5 u-section-2" id="carousel_786c">
+      <div class="u-clearfix u-sheet u-valign-middle u-sheet-1">
+        <div class="u-align-center u-container-style u-expanded-width-lg u-expanded-width-md u-expanded-width-sm u-expanded-width-xs u-group u-group-1" data-animation-name="customAnimationIn" data-animation-duration="3000">
+          <div class="u-container-layout u-container-layout-1">
+            <h2 class="u-text u-text-palette-1-base u-text-1">
+              <span style="font-weight: normal;">Welcome to CataractEye</span>
+            </h2>
+            <div class="u-border-2 u-border-palette-1-base u-line u-line-horizontal u-line-1"></div>
+            <p class="u-text u-text-grey-80 u-text-2">CataractEye adalah sistem berbasis kecerdasan buatan yang dirancang untuk mendeteksi katarak pada citra mata. Model yang digunakan pada aplikasi ini merupakan model terbaik hasil analisis performa dari berbagai metode transfer learning dengan beberapa variasi rasio pembagian data, validasi k-fold, dan epoch pelatihan. Model terbaik diperoleh pada model ResNet50V2 dengan konfigurasi rasio data 80:20, fold ke-4, dan epoch ke-18 dari 20 epoch pelatihan, dengan akurasi validasi mencapai 99,66%.&nbsp;</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Halaman Aplikasi -->
+    <section class="u-clearfix u-section-3" id="carousel_60b7">
+      <div class="u-clearfix u-sheet u-sheet-1">
+        <h2 class="u-align-center u-custom-font u-text u-text-palette-1-base u-text-1">
+          Upload atau Ambil Gambar
+        </h2>
+        <h2 class="u-align-center u-custom-font u-text u-text-palette-1-base u-text-2">
+          Hasil Prediksi
+        </h2>
+
+        <div class="u-clearfix u-expanded-width u-gutter-20 u-layout-wrap u-layout-wrap-1">
+          <div class="u-gutter-0 u-layout">
+            <div class="u-layout-row">
+
+              <!-- Kolom Kamera & Upload -->
+              <div class="u-container-style u-layout-cell u-size-30 u-layout-cell-1">
+                <form style="margin-left: 50px;">
+                  <p>Silakan ambil gambar atau upload gambar mata Anda.</p>
+
+                  <video id="player" autoplay></video> <br>
+                  <canvas id="canvas" style="display:none;"></canvas>
+
+                  <div style="margin-top: 10px;">
+                    <button id="capture" type="button">Capture</button>
+                    <button id="deletePhoto" type="button" style="display: none;">Hapus Foto</button>
+                    <button id="downloadButton" type="button" disabled>Save</button>
+                  </div>
+
+                  <p style="margin-top: 20px;">Atau upload gambar:</p>
+                  <input type="file" id="input_gambar" name="file" accept=".jpg,.jpeg,.png">
+
+                  
+                </form>
+              </div>
+
+              <!-- Kolom Hasil Prediksi -->
+              <div class="u-align-right u-container-style u-layout-cell u-size-30 u-layout-cell-2">
+                <div class="u-container-layout u-container-layout-2" align="center">
+                  <img id="photo" src="" alt="Hasil Capture / Upload" style="display:none;">
+                  <div id="hasil_prediksi" 
+                      class="u-text u-text-default" 
+                      style="font-weight: bold; color: #003366;">
+                    Silakan capture atau upload gambar mata terlebih dahulu.
+                  </div>
+                  <button type="button" id="prediksi_submit" class="btn btn-default btn-lg" style="margin-top: 20px;">
+                    Prediksi
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        const player = document.getElementById("player");
+        const canvas = document.getElementById("canvas");
+        const context = canvas.getContext('2d');
+        const captureButton = document.getElementById("capture");
+        const deleteButton = document.getElementById("deletePhoto");
+        const downloadButton = document.getElementById("downloadButton");
+        const photo = document.getElementById("photo");
+        const hasilPrediksi = document.getElementById("hasil_prediksi");
+        const inputGambar = document.getElementById("input_gambar");
+        const prediksiButton = document.getElementById("prediksi_submit");
+        const constraints = { video: true };
+        let capturedImage = null;
+
+        //  Sembunyikan tombol Prediksi di awal
+        prediksiButton.style.display = "none";
+
+        // Aktifkan kamera
+        navigator.mediaDevices.getUserMedia(constraints).then((stream) => {
+          player.srcObject = stream;
+
+          player.addEventListener("loadedmetadata", () => {
+            canvas.width = player.videoWidth;
+            canvas.height = player.videoHeight;
+          });
+        });
+
+        // Tombol Capture
+        captureButton.addEventListener('click', () => {
+          context.drawImage(player, 0, 0, canvas.width, canvas.height);
+          const dataURL = canvas.toDataURL("image/jpeg", 1.0);
+          photo.src = dataURL;
+          photo.style.display = "block";
+          canvas.style.display = "block";
+          deleteButton.style.display = "inline";
+          downloadButton.disabled = false;
+          capturedImage = dataURL;
+          inputGambar.value = "";  // kosongkan file upload agar tidak ikut dipakai
+          hasilPrediksi.innerText = "Gambar berhasil diambil. Silakan klik tombol Prediksi untuk melanjutkan.";
+          hasilPrediksi.style.color = "#003366";
+          
+          //  tampilkan tombol prediksi
+          prediksiButton.style.display = "inline-block";
+        });
+
+        deleteButton.addEventListener("click", () => {
+          photo.style.display = "none";
+          canvas.style.display = "none";
+          deleteButton.style.display = "none";
+          hasilPrediksi.innerText = "Silakan capture atau upload gambar mata terlebih dahulu.";
+          hasilPrediksi.style.color = "#003366";
+          capturedImage = null;
+          inputGambar.value = "";  // hapus file dari form upload
+          
+          //  sembunyikan tombol prediksi
+          prediksiButton.style.display = "none";
+        });
+
+        // Tombol Save
+        downloadButton.addEventListener("click", function() {
+          if (!capturedImage) return;
+          const a = document.createElement("a");
+          a.href = capturedImage;
+          a.download = "gambar.jpg";
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+        });
+
+        // Upload gambar
+        inputGambar.addEventListener("change", function(e) {
+          const file = e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = function(event) {
+            photo.src = event.target.result;
+            photo.style.display = "block";
+            canvas.style.display = "none";
+            deleteButton.style.display = "inline";
+            hasilPrediksi.innerText = "Gambar berhasil diupload. Silakan klik tombol Prediksi untuk melanjutkan.";
+            hasilPrediksi.style.color = "#003366";
+            capturedImage = event.target.result;
+
+            //  tampilkan tombol prediksi
+            prediksiButton.style.display = "inline-block";
+          };
+          reader.readAsDataURL(file);
+        });
+
+        // Tombol Prediksi
+        // Tombol Prediksi
+        prediksiButton.addEventListener("click", function() {
+          if (!capturedImage && !inputGambar.files[0]) {
+            hasilPrediksi.innerText = "Silakan capture atau upload gambar mata terlebih dahulu.";
+            hasilPrediksi.style.color = "red";
+            return;
+          }
+
+          hasilPrediksi.innerText = "Sedang memproses gambar...";
+          hasilPrediksi.style.color = "#003366";
+
+          //  Sembunyikan tombol prediksi selama proses
+          prediksiButton.style.display = "none";
+
+          const formData = new FormData();
+          if (inputGambar.files[0]) {
+            formData.append("file", inputGambar.files[0]);
+          } else {
+            const blob = dataURLtoBlob(capturedImage);
+            formData.append("file", blob, "capture.jpg");
+          }
+
+          //  Versi fetch baru dengan validasi gambar invalid
+          fetch("/api/deteksi", {
+            method: "POST",
+            body: formData
+          })
+            .then(async (response) => {
+              const data = await response.json();
+
+              //  Jika Flask kirim status 400 (gambar tidak valid)
+              if (!response.ok) {
+                hasilPrediksi.innerText =
+                  data.pesan ||
+                  "Objek gambar tidak valid, silakan upload atau capture gambar mata dengan benar.";
+                hasilPrediksi.style.color = "red";
+                prediksiButton.style.display = "inline-block"; // tampilkan lagi tombol
+                return;
+              }
+
+              //  Jika prediksi berhasil
+              const confidence = data.confidence ? (data.confidence).toFixed(2) : null;
+              hasilPrediksi.innerText = confidence
+                ? `Hasil Prediksi: ${data.prediksi} (${confidence}% yakin)`
+                : `Hasil Prediksi: ${data.prediksi}`;
+              hasilPrediksi.style.color = "#003366";
+
+              // tampilkan lagi tombol prediksi
+              prediksiButton.style.display = "inline-block";
+            })
+            
+        });
+
+
+        // Convert base64 ke blob
+        function dataURLtoBlob(dataURL) {
+          const byteString = atob(dataURL.split(",")[1]);
+          const ab = new ArrayBuffer(byteString.length);
+          const ia = new Uint8Array(ab);
+          for (let i = 0; i < byteString.length; i++) {
+            ia[i] = byteString.charCodeAt(i);
+          }
+          return new Blob([ab], { type: "image/jpeg" });
+        }
+
+        
+
+      </script>
+
+
+    </section>
+
+
+    <!-- Halaman Info -->
+    <section class="u-clearfix u-custom-color-3 u-section-4" id="carousel_e8f9">
+      <div class="u-clearfix u-sheet u-sheet-1">
+        <div class="u-container-style u-expanded-width-lg u-expanded-width-md u-expanded-width-sm u-expanded-width-xs u-group u-group-1" data-animation-name="customAnimationIn" data-animation-duration="3000">
+          <div class="u-container-layout u-valign-middle-md u-container-layout-1">
+            <h1 class="u-align-center u-text u-text-1">Info</h1>
+            <p class="u-align-center u-text u-text-2"> Katarak adalah kekeruhan pada lensa mata. Munculnya katarak pada mata akan mengakibatkan lemahnya penglihatan bahkan bisa sampai buta. Katarak bisa mengenai seluruh kelompok umur, tetapi paling sering terjadi pada usia lebih dari 50 tahun. Setelah anda melakukan prediksi menggunakan aplikasi ini dan mendapatkan hasil prediksi jika anda mengalami mata katarak, akan lebih baik jika anda dapat memerikasakan lebih lanjut kondisi mata anda pada ahli nya. Klik tombol dibawah ini untuk melihat lokasi klinik dokter mata terdekat di daerah anda.</p>
+            <a href="https://www.google.com/maps/search/dokter+mata+terdekat/" class="u-border-3 u-border-grey-75 u-btn u-btn-round u-button-style u-radius-20 u-white u-btn-1">
+              <span class="u-icon">
+                <svg class="u-svg-content" viewBox="0 0 54.757 54.757" x="0px" y="0px" style="width: 1em; height: 1em;">
+                  <g>
+                    <path d="M27.557,12c-3.859,0-7,3.141-7,7s3.141,7,7,7s7-3.141,7-7S31.416,12,27.557,12z M27.557,24c-2.757,0-5-2.243-5-5
+                    s2.243-5,5-5s5,2.243,5,5S30.314,24,27.557,24z"></path>
+                    <path d="M40.94,5.617C37.318,1.995,32.502,0,27.38,0c-5.123,0-9.938,1.995-13.56,5.617c-6.703,6.702-7.536,19.312-1.804,26.952
+                    L27.38,54.757L42.721,32.6C48.476,24.929,47.643,12.319,40.94,5.617z M41.099,31.431L27.38,51.243L13.639,31.4
+                    C8.44,24.468,9.185,13.08,15.235,7.031C18.479,3.787,22.792,2,27.38,2s8.901,1.787,12.146,5.031
+                    C45.576,13.08,46.321,24.468,41.099,31.431z"></path>
+                  </g>
+                </svg>
+              </span>&nbsp;Lokasi
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- halamaan info part 2 -->
+    <section class="u-align-center u-clearfix u-grey-light-3 u-section-5" id="carousel_24be">
+      <div class="u-clearfix u-sheet u-valign-middle u-sheet-1">
+        <div class="u-expanded-width u-list u-list-1">
+          <div class="u-repeater u-repeater-1">
+            <div class="u-align-center u-container-style u-list-item u-palette-1-base u-repeater-item u-list-item-1">
+              <div class="u-container-layout u-similar-container u-valign-middle u-container-layout-1">
+                <p class="u-align-center u-text u-text-1">Gejala</p>
+                <p class="u-text u-text-2" data-animation-name="customAnimationIn" data-animation-duration="3000"> 1. Pandangan mata menjadi buram pada saat melihat suatu objek atau membaca suatu tulisan.<br>2. Sensitifitas terhadap cahaya atau sinar menjadi tinggi.<br>3. Pada saat melihat objek benda dan cahaya dengan menggunakan satu mata saja, objek dapat terlihat seperti ganda.<br>4. Kesulitan melihat pada malam hari.<br>5. Pada saat memandang sinar akan muncul lingkaran cahaya pada penglihatan.
+                </p>
+              </div>
+            </div>
+            <div class="u-align-center u-container-style u-list-item u-palette-1-base u-repeater-item u-video-cover u-list-item-2">
+              <div class="u-container-layout u-similar-container u-valign-middle u-container-layout-2">
+                <p class="u-align-center u-text u-text-3"><b>Faktor Risiko Katarak</b>
+                </p>
+                <p class="u-text u-text-4" data-animation-name="customAnimationIn" data-animation-duration="3000">1. Penuaan.<br>2. Riwayat trauma.<br>3. Infeksi saat kehamilan.<br>4.&nbsp;&nbsp;Mengonsumsi obat-obatan tertentu dalam jangka waktu lama.<br>5. Pengidap penyakit tertentu.<br>6. Kebiasaan merokok dan mengonsumsi alkohol.<br>7. Paparan sinar matahari yang lama pada mata.<br>8. Paparan toksin atau racun.<br>9. Riwayat keluarga yang mengidap katarak.<br>10. Riwayat operasi pada mata.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Halaman Developer -->
+    <section class="u-align-center u-clearfix u-section-6" id="sec-b939">
+      <div class="u-clearfix u-sheet u-sheet-1">
+        <h1 class="u-text u-text-default u-text-1" data-animation-name="customAnimationIn" data-animation-duration="2500" data-animation-delay="0">Developer</h1>
+        <p class="u-text u-text-default u-text-2" data-animation-name="customAnimationIn" data-animation-duration="2500" data-animation-delay="0">Aplikasi ini dibuat sebagai projek tugas akhir yang dibuat oleh:</p>
+        <div class="u-expanded-width u-list u-list-2">
+          
+            <div class="u-align-center u-container-style u-list-item u-repeater-item u-list-item-3" data-animation-name="customAnimationIn" data-animation-duration="2500" data-animation-delay="0">
+              <div class="u-container-layout u-similar-container u-valign-top u-container-layout-3">
+                <div alt="" class="u-image u-image-circle u-image-3" data-image-width="1080" data-image-height="1080"></div>
+                <h4 class="u-align-center u-text u-text-default u-text-7">Nuri Iman Sari</h4>
+                <p class="u-text u-text-8"> Stambuk F55120045 <br> Mahasiswa Teknik Informatika<br>Universitas Tadulako&nbsp;
+                </p>
+                <div class="u-social-icons u-spacing-10 u-social-icons-3">
+                  <a class="u-social-url" target="_blank" data-type="YouTube" title="YouTube" href="https://www.youtube.com/channel/UCwtyjsjuCs6uUK6y_i8u1Iw"><span class="u-icon u-social-icon u-social-youtube u-icon-9"><svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 112 112" style=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#svg-2849"></use></svg><svg class="u-svg-content" viewBox="0 0 112 112" x="0" y="0" id="svg-2849"><circle fill="currentColor" cx="56.1" cy="56.1" r="55"></circle><path fill="#FFFFFF" d="M74.9,33.3H37.3c-7.4,0-13.4,6-13.4,13.4v18.8c0,7.4,6,13.4,13.4,13.4h37.6c7.4,0,13.4-6,13.4-13.4V46.7 C88.3,39.3,82.3,33.3,74.9,33.3L74.9,33.3z M65.9,57l-17.6,8.4c-0.5,0.2-1-0.1-1-0.6V47.5c0-0.5,0.6-0.9,1-0.6l17.6,8.9 C66.4,56,66.4,56.8,65.9,57L65.9,57z"></path></svg></span>
+                  </a>
+                  <a class="u-social-url" target="_blank" data-type="Github" title="Github" href="https://github.com/nurryy"><span class="u-icon u-social-github u-social-icon u-icon-10"><svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 112 112" style=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#svg-1a96"></use></svg><svg class="u-svg-content" viewBox="0 0 112 112" x="0" y="0" id="svg-1a96"><circle fill="currentColor" cx="56.1" cy="56.1" r="55"></circle><path fill="#FFFFFF" d="M88,51.3c0-5.5-1.9-10.2-5.3-13.7c0.6-1.3,2.3-6.5-0.5-13.5c0,0-4.2-1.4-14,5.3c-4.1-1.1-8.4-1.7-12.7-1.8
+                  c-4.3,0-8.7,0.6-12.7,1.8c-9.7-6.6-14-5.3-14-5.3c-2.8,7-1,12.2-0.5,13.5C25,41.2,23,45.7,23,51.3c0,19.6,11.9,23.9,23.3,25.2
+                  c-1.5,1.3-2.8,3.5-3.2,6.8c-3,1.3-10.2,3.6-14.9-4.3c0,0-2.7-4.9-7.8-5.3c0,0-5-0.1-0.4,3.1c0,0,3.3,1.6,5.6,7.5c0,0,3,9.1,17.2,6
+                  c0,4.3,0.1,8.3,0.1,9.5h25.2c0-1.7,0.1-7.2,0.1-14c0-4.7-1.7-7.9-3.4-9.4C76,75.2,88,70.9,88,51.3z"></path></svg></span>
+                  </a>
+                  <a class="u-social-url" target="_blank" data-type="Instagram" title="Instagram" href="https://www.instagram.com/_nurryy_/"><span class="u-icon u-social-icon u-social-instagram u-icon-11"><svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 112 112" style=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#svg-0191"></use></svg><svg class="u-svg-content" viewBox="0 0 112 112" x="0" y="0" id="svg-0191"><circle fill="currentColor" cx="56.1" cy="56.1" r="55"></circle><path fill="#FFFFFF" d="M55.9,38.2c-9.9,0-17.9,8-17.9,17.9C38,66,46,74,55.9,74c9.9,0,17.9-8,17.9-17.9C73.8,46.2,65.8,38.2,55.9,38.2
+                  z M55.9,66.4c-5.7,0-10.3-4.6-10.3-10.3c-0.1-5.7,4.6-10.3,10.3-10.3c5.7,0,10.3,4.6,10.3,10.3C66.2,61.8,61.6,66.4,55.9,66.4z"></path><path fill="#FFFFFF" d="M74.3,33.5c-2.3,0-4.2,1.9-4.2,4.2s1.9,4.2,4.2,4.2s4.2-1.9,4.2-4.2S76.6,33.5,74.3,33.5z"></path><path fill="#FFFFFF" d="M73.1,21.3H38.6c-9.7,0-17.5,7.9-17.5,17.5v34.5c0,9.7,7.9,17.6,17.5,17.6h34.5c9.7,0,17.5-7.9,17.5-17.5V38.8
+                  C90.6,29.1,82.7,21.3,73.1,21.3z M83,73.3c0,5.5-4.5,9.9-9.9,9.9H38.6c-5.5,0-9.9-4.5-9.9-9.9V38.8c0-5.5,4.5-9.9,9.9-9.9h34.5
+                  c5.5,0,9.9,4.5,9.9,9.9V73.3z"></path></svg></span>
+                  </a>
+                  <a class="u-social-url" target="_blank" data-type="Email" title="Email" href="mailto:nuriimansari@gmail.com"><span class="u-icon u-social-email u-social-icon u-icon-12"><svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 112 112" style=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#svg-804f"></use></svg><svg class="u-svg-content" viewBox="0 0 112 112" x="0" y="0" id="svg-804f"><circle fill="currentColor" cx="56.1" cy="56.1" r="55"></circle><path id="path3864" fill="#FFFFFF" d="M27.2,28h57.6c4,0,7.2,3.2,7.2,7.2l0,0v42.7c0,3.9-3.2,7.2-7.2,7.2l0,0H27.2
+                  c-4,0-7.2-3.2-7.2-7.2V35.2C20,31.1,23.2,28,27.2,28 M56,52.9l28.8-17.8H27.2L56,52.9 M27.2,77.7h57.6V43.5L56,61.3L27.2,43.5V77.7z
+                  "></path></svg></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Halaman Footer -->
+    <footer class="u-align-center-md u-align-center-sm u-align-center-xs u-clearfix u-footer u-grey-80" id="sec-8ab1">
+      <div class="u-clearfix u-sheet u-sheet-1">
+        <a href="http://localhost:5000/cataract-eye?file=#page" class="u-image u-logo u-image-1" data-image-width="347" data-image-height="94">
+          <img  src={{ url_for('static', filename='/images/Cloudy4.png') }} class="u-logo-image u-logo-image-1">
+        </a>
+        <p class="u-align-center-lg u-align-center-md u-align-center-xl u-text u-text-1"> Copyright © 2025 CataractEye Universitas Tadulako</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript untuk Animasi Scroll dan Prediksi Model -->
+    <script  src={{ url_for('static', filename='/js/client_side.js') }}></script>
+      
+  </body>
+</html>
