@@ -199,11 +199,7 @@ Seaborn
 
 **Nuri Iman Sari**
 
-Undergraduate Student
-
-Department of Informatics
-
-Halu Oleo University
+A Fresh Graduate in Informatics Engineering of Tadulako University
 
 GitHub:
 https://github.com/nurryy
